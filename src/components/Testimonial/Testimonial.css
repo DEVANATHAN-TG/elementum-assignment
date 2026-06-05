@@ -1,0 +1,124 @@
+.testimonials {
+  padding: 120px 0;
+  text-align: center;
+  background: var(--white);
+}
+
+.testimonials-title {
+  font-size: 45px;
+  font-weight: 400;
+  line-height: 1.2;
+  margin-bottom: 80px;
+}
+
+.testimonials-spray {
+  position: relative;
+  height: 500px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.center-circle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  overflow: hidden;
+  z-index: 2;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  transition: transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.center-circle:hover {
+  transform: translate(-50%, -50%) scale(1.05);
+}
+
+.center-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.spray-circle {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  animation: float-small 5s ease-in-out infinite;
+}
+
+@keyframes float-small {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.spray-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.s1 { top: 10%; left: 15%; width: 70px; height: 70px; animation-delay: 0.2s; }
+.s2 { top: 15%; right: 10%; width: 90px; height: 90px; animation-delay: 0.7s; animation-duration: 6s; }
+.s3 { bottom: 10%; left: 20%; width: 85px; height: 85px; animation-delay: 1.1s; animation-duration: 5.5s; }
+.s4 { bottom: 15%; right: 15%; width: 75px; height: 75px; animation-delay: 0.4s; }
+.s5 { top: 45%; left: 5%; width: 60px; height: 60px; animation-delay: 1.5s; animation-duration: 4.5s; }
+
+@media (max-width: 768px) {
+  .testimonials-title {
+    font-size: 32px;
+  }
+  .testimonials-spray {
+    height: 400px;
+  }
+  .center-circle {
+    width: 200px;
+    height: 200px;
+  }
+  .spray-circle {
+      display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .testimonial {
+    padding: 60px 25px;
+  }
+
+  .testimonial-title {
+    font-size: 36px;
+    margin-bottom: 50px;
+  }
+
+  .testimonial-content {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .testimonial-images {
+    width: 200px;
+    height: 200px;
+  }
+
+  .testimonial-image {
+    width: 60px;
+    height: 60px;
+  }
+
+  .testimonial-card {
+    padding: 30px 20px;
+  }
+
+  .testimonial-text {
+    font-size: 14px;
+  }
+}

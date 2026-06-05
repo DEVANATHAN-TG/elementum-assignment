@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --black: #0B0B0B;
+  --white: #FFFFFF;
+  --green: #DDEFE3;
+  --pink: #F6B7E8;
+  --purple: #8B3DFF;
+  --orange: #F4B44B;
+  --red: #FF6B6B;
+  --gray: #555555;
+}
+
+body {
+  font-family: 'Space Grotesk', sans-serif;
+  background: var(--white);
+  color: var(--black);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Space Grotesk', sans-serif;
+  color: var(--black);
+  font-weight: 400;
+}
+
+p {
+  font-size: 16px;
+  line-height: 26px;
+  color: var(--gray);
+}
+
+section {
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
+
+.container {
+  max-width: 1440px;
+  margin: auto;
+  padding: 0 100px;
+}
+
+.highlight-pink {
+  background: var(--pink);
+  padding: 0 15px;
+  border-radius: 50px;
+  display: inline-block;
+}
+
+.highlight-green {
+  background: var(--green);
+  padding: 0 15px;
+  border-radius: 50px;
+  display: inline-block;
+}
+
+.underline-orange {
+  position: relative;
+  display: inline-block;
+}
+
+.underline-orange::after {
+  content: "";
+  position: absolute;
+  bottom: 0px;
+  left: 0;
+  width: 100%;
+  height: 8px;
+  background-color: var(--orange);
+  z-index: -1;
+  opacity: 0.6;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+  section {
+    padding: 50px 25px;
+  }
+  .container {
+    padding: 0 25px;
+  }
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+

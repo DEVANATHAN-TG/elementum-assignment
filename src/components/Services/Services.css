@@ -1,0 +1,65 @@
+.services {
+  padding: 120px 0;
+}
+
+.services-title {
+  font-size: 70px;
+  line-height: 1;
+  font-weight: 400;
+  margin-bottom: 80px;
+}
+
+.services-list {
+  border-top: 1px solid #ddd;
+}
+
+.offer-card {
+  display: grid;
+  grid-template-columns: 350px 1fr 50px;
+  align-items: center;
+  padding: 60px 0;
+  border-bottom: 1px solid #ddd;
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+
+.offer-card:hover {
+  transform: translateX(30px);
+}
+
+.card-small-text {
+  font-size: 15px;
+  line-height: 22px;
+  color: var(--gray);
+  max-width: 250px;
+}
+
+.card-title {
+  font-size: 42px;
+  font-weight: 400;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.card-arrow {
+  font-size: 40px;
+  text-align: right;
+  font-weight: 300;
+}
+
+@media (max-width: 768px) {
+  .services-title {
+    font-size: 42px;
+  }
+  .offer-card {
+    grid-template-columns: 1fr 50px;
+    gap: 20px;
+    padding: 40px 0;
+  }
+  .card-small-text {
+    grid-column: 1 / -1;
+    margin-bottom: 10px;
+  }
+  .card-title {
+    font-size: 28px;
+  }
+}
